@@ -1,0 +1,1225 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Royal Grand Hotel | Luxury & Comfort</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@500;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+:root {
+  --black: #171613;
+  --dark: #222019;
+  --gold: #c7a56a;
+  --gold-light: #e8d3a9;
+  --cream: #f8f5ef;
+  --white: #fff;
+  --text: #706d65;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html { scroll-behavior: smooth; }
+
+body {
+  font-family: 'DM Sans', sans-serif;
+  color: var(--black);
+  overflow-x: hidden;
+}
+
+a { color: inherit; text-decoration: none; }
+
+.container {
+  width: min(1160px, 90%);
+  margin: auto;
+}
+
+.section { padding: 95px 0; }
+
+.eyebrow {
+  color: var(--gold);
+  font-size: 11px;
+  letter-spacing: 4px;
+  font-weight: 800;
+  margin-bottom: 15px;
+}
+
+.heading {
+  text-align: center;
+  max-width: 700px;
+  margin: 0 auto 48px;
+}
+
+.heading h2 {
+  font: 700 clamp(32px, 4vw, 47px) 'Playfair Display', serif;
+  margin-bottom: 15px;
+}
+
+.heading p {
+  color: var(--text);
+  font-size: 14px;
+  line-height: 1.9;
+}
+
+/* TOP BAR */
+
+.topbar {
+  background: var(--black);
+  color: #ddd6c9;
+  padding: 10px 5%;
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 12px;
+  font-size: 12px;
+}
+
+/* NAVBAR */
+
+.navbar {
+  height: 84px;
+  padding: 0 5%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: white;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  box-shadow: 0 5px 25px #0000000b;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.logo-icon {
+  width: 48px;
+  height: 48px;
+  display: grid;
+  place-items: center;
+  border: 1px solid var(--gold);
+  color: var(--gold);
+  font: 700 27px 'Playfair Display', serif;
+}
+
+.logo h2 {
+  font: 700 18px 'Playfair Display', serif;
+  letter-spacing: 1px;
+}
+
+.logo small {
+  display: block;
+  color: var(--gold);
+  letter-spacing: 3px;
+  font-size: 9px;
+  margin-top: 4px;
+}
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 25px;
+}
+
+.nav-links a {
+  font-size: 12px;
+  font-weight: 700;
+  transition: .3s;
+}
+
+.nav-links a:hover { color: var(--gold); }
+
+.btn {
+  display: inline-block;
+  padding: 14px 24px;
+  background: var(--gold);
+  color: white;
+  border: 1px solid var(--gold);
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 1px;
+  cursor: pointer;
+  transition: .3s;
+}
+
+.btn:hover {
+  background: var(--black);
+  border-color: var(--black);
+  transform: translateY(-3px);
+}
+
+.menu-toggle {
+  display: none;
+  border: none;
+  background: none;
+  font-size: 27px;
+  cursor: pointer;
+}
+
+/* HERO */
+
+.hero {
+  min-height: 690px;
+  display: flex;
+  align-items: center;
+  text-align: center;
+  color: white;
+  background:
+    linear-gradient(rgba(15,14,11,.57), rgba(15,14,11,.72)),
+    url('https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?auto=format&fit=crop&w=1900&q=85')
+    center/cover;
+}
+
+.hero-content { width: 100%; }
+
+.hero-tag {
+  color: var(--gold-light);
+  font-size: 12px;
+  letter-spacing: 5px;
+  font-weight: 800;
+  margin-bottom: 25px;
+}
+
+.hero h1 {
+  font: 700 clamp(44px, 7vw, 83px)/1.1 'Playfair Display', serif;
+  max-width: 900px;
+  margin: 0 auto 25px;
+}
+
+.hero h1 span { color: var(--gold-light); }
+
+.hero p {
+  color: #eee9e0;
+  font-size: 15px;
+  line-height: 1.9;
+  max-width: 610px;
+  margin: 0 auto 32px;
+}
+
+.hero .btn {
+  padding: 16px 30px;
+}
+
+/* BOOKING BAR */
+
+.booking {
+  background: white;
+  box-shadow: 0 12px 45px #00000012;
+  padding: 30px;
+  margin-top: -45px;
+  position: relative;
+  z-index: 10;
+}
+
+.booking-form {
+  display: grid;
+  grid-template-columns: repeat(4,1fr) auto;
+  gap: 15px;
+  align-items: end;
+}
+
+.booking-field label {
+  display: block;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 1px;
+  margin-bottom: 10px;
+}
+
+.booking-field input,
+.booking-field select {
+  width: 100%;
+  padding: 13px;
+  border: 1px solid #e6e1d7;
+  background: var(--cream);
+  outline: none;
+  font: 13px 'DM Sans', sans-serif;
+}
+
+.booking-field input:focus,
+.booking-field select:focus { border-color: var(--gold); }
+
+/* INTRO */
+
+.intro-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 65px;
+  align-items: center;
+}
+
+.intro-image { position: relative; }
+
+.intro-image img {
+  width: 100%;
+  height: 470px;
+  object-fit: cover;
+}
+
+.intro-badge {
+  position: absolute;
+  bottom: -20px;
+  right: -18px;
+  padding: 22px;
+  background: var(--gold);
+  color: white;
+  font: 700 20px 'Playfair Display', serif;
+}
+
+.intro-content h2 {
+  font: 700 44px 'Playfair Display', serif;
+  margin-bottom: 20px;
+}
+
+.intro-content p {
+  color: var(--text);
+  font-size: 14px;
+  line-height: 1.9;
+  margin-bottom: 18px;
+}
+
+.intro-points {
+  list-style: none;
+  margin: 25px 0;
+}
+
+.intro-points li {
+  margin-bottom: 13px;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.intro-points li::before {
+  content: "✦";
+  color: var(--gold);
+  margin-right: 12px;
+}
+
+/* ROOMS */
+
+.rooms { background: var(--cream); }
+
+.room-grid {
+  display: grid;
+  grid-template-columns: repeat(3,1fr);
+  gap: 24px;
+}
+
+.room-card {
+  background: white;
+  overflow: hidden;
+  box-shadow: 0 12px 35px #00000009;
+  transition: .35s;
+}
+
+.room-card:hover { transform: translateY(-8px); }
+
+.room-card img {
+  width: 100%;
+  height: 245px;
+  object-fit: cover;
+  transition: .5s;
+}
+
+.room-card:hover img { transform: scale(1.04); }
+
+.room-info { padding: 25px; }
+
+.room-info h3 {
+  font: 700 23px 'Playfair Display', serif;
+  margin-bottom: 12px;
+}
+
+.room-info p {
+  color: var(--text);
+  font-size: 13px;
+  line-height: 1.8;
+}
+
+.room-meta {
+  display: flex;
+  justify-content: space-between;
+  border-top: 1px solid #eee9df;
+  margin-top: 20px;
+  padding-top: 18px;
+  align-items: center;
+}
+
+.room-meta strong {
+  color: #a47e40;
+  font-size: 16px;
+}
+
+.room-meta span {
+  color: var(--text);
+  font-size: 11px;
+}
+
+/* FACILITIES */
+
+.facility-grid {
+  display: grid;
+  grid-template-columns: repeat(4,1fr);
+  gap: 18px;
+}
+
+.facility-card {
+  text-align: center;
+  padding: 32px 18px;
+  border: 1px solid #e9e4d9;
+  transition: .3s;
+}
+
+.facility-card:hover {
+  background: var(--black);
+  color: white;
+  border-color: var(--gold);
+  transform: translateY(-5px);
+}
+
+.facility-icon {
+  font-size: 32px;
+  margin-bottom: 18px;
+}
+
+.facility-card h3 {
+  font: 700 19px 'Playfair Display', serif;
+  margin-bottom: 10px;
+}
+
+.facility-card p {
+  color: var(--text);
+  font-size: 12px;
+  line-height: 1.8;
+}
+
+.facility-card:hover p { color: #d4cfc4; }
+
+/* DINING */
+
+.dining {
+  background: var(--black);
+  color: white;
+}
+
+.dining-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 60px;
+  align-items: center;
+}
+
+.dining-grid img {
+  width: 100%;
+  height: 450px;
+  object-fit: cover;
+}
+
+.dining-content h2 {
+  font: 700 43px 'Playfair Display', serif;
+  margin-bottom: 20px;
+}
+
+.dining-content p {
+  color: #d0cbc0;
+  font-size: 14px;
+  line-height: 1.9;
+  margin-bottom: 25px;
+}
+
+/* GALLERY */
+
+.gallery { background: var(--cream); }
+
+.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(3,1fr);
+  gap: 15px;
+}
+
+.gallery-grid img {
+  width: 100%;
+  height: 230px;
+  object-fit: cover;
+  transition: .35s;
+}
+
+.gallery-grid img:hover {
+  filter: brightness(.8);
+  transform: scale(1.025);
+}
+
+/* REVIEWS */
+
+.review-grid {
+  display: grid;
+  grid-template-columns: repeat(3,1fr);
+  gap: 22px;
+}
+
+.review-card {
+  border: 1px solid #e9e4da;
+  padding: 30px;
+}
+
+.stars {
+  color: var(--gold);
+  letter-spacing: 4px;
+  margin-bottom: 20px;
+}
+
+.review-card p {
+  color: var(--text);
+  font-size: 13px;
+  line-height: 1.9;
+  margin-bottom: 22px;
+}
+
+.review-card h3 {
+  font: 700 19px 'Playfair Display', serif;
+}
+
+.review-card small {
+  display: block;
+  color: var(--gold);
+  margin-top: 6px;
+}
+
+/* BOOKING CTA */
+
+.cta {
+  text-align: center;
+  color: white;
+  background:
+    linear-gradient(rgba(15,14,11,.78),rgba(15,14,11,.78)),
+    url('https://images.unsplash.com/photo-1519821172141-b5d8e5e1f1b2?auto=format&fit=crop&w=1800&q=85')
+    center/cover;
+}
+
+.cta h2 {
+  font: 700 clamp(35px,5vw,55px) 'Playfair Display', serif;
+  margin-bottom: 20px;
+}
+
+.cta p {
+  color: #eee7dc;
+  line-height: 1.9;
+  max-width: 620px;
+  margin: 0 auto 30px;
+}
+
+/* CONTACT */
+
+.contact-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 55px;
+}
+
+.contact-info h2 {
+  font: 700 40px 'Playfair Display', serif;
+  margin-bottom: 20px;
+}
+
+.contact-info > p {
+  color: var(--text);
+  line-height: 1.9;
+  font-size: 14px;
+  margin-bottom: 20px;
+}
+
+.contact-item {
+  border-bottom: 1px solid #eee9df;
+  padding: 16px 0;
+  font-size: 13px;
+}
+
+.contact-item strong { color: #a47e40; }
+
+.contact-form {
+  background: var(--cream);
+  padding: 32px;
+}
+
+.contact-form h3 {
+  font: 700 26px 'Playfair Display', serif;
+  margin-bottom: 22px;
+}
+
+.form-group { margin-bottom: 15px; }
+
+.form-group input,
+.form-group textarea {
+  width: 100%;
+  padding: 14px;
+  border: 1px solid #e3ded4;
+  background: white;
+  outline: none;
+  font: 13px 'DM Sans', sans-serif;
+}
+
+.form-group textarea {
+  height: 105px;
+  resize: vertical;
+}
+
+.form-group input:focus,
+.form-group textarea:focus { border-color: var(--gold); }
+
+/* FOOTER */
+
+.footer {
+  background: #14130f;
+  color: white;
+  padding: 65px 0 20px;
+}
+
+.footer-grid {
+  display: grid;
+  grid-template-columns: 1.5fr 1fr 1fr 1fr;
+  gap: 35px;
+  margin-bottom: 45px;
+}
+
+.footer h3 {
+  color: var(--gold-light);
+  font: 700 20px 'Playfair Display', serif;
+  margin-bottom: 18px;
+}
+
+.footer p, .footer a {
+  display: block;
+  color: #c7c1b6;
+  font-size: 13px;
+  line-height: 2.2;
+}
+
+.footer a:hover { color: var(--gold-light); }
+
+.footer-bottom {
+  border-top: 1px solid #ffffff20;
+  text-align: center;
+  padding-top: 20px;
+  color: #bcb5a8;
+  font-size: 12px;
+}
+
+/* ANIMATIONS */
+
+.reveal {
+  opacity: 0;
+  transform: translateY(28px);
+  transition: .7s ease;
+}
+
+.reveal.show {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.back-top {
+  position: fixed;
+  right: 25px;
+  bottom: 25px;
+  width: 45px;
+  height: 45px;
+  background: var(--gold);
+  color: white;
+  border: 0;
+  font-size: 22px;
+  cursor: pointer;
+  display: none;
+  z-index: 999;
+}
+
+/* RESPONSIVE */
+
+@media(max-width: 1000px) {
+  .nav-links {
+    display: none;
+    position: absolute;
+    top: 84px;
+    left: 0;
+    width: 100%;
+    background: white;
+    flex-direction: column;
+    padding: 25px;
+    gap: 22px;
+    box-shadow: 0 10px 25px #0001;
+  }
+
+  .nav-links.active { display: flex; }
+  .menu-toggle { display: block; }
+  .navbar > .btn { display: none; }
+
+  .booking-form { grid-template-columns: 1fr 1fr; }
+  .intro-grid, .dining-grid, .contact-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .facility-grid { grid-template-columns: 1fr 1fr; }
+  .footer-grid { grid-template-columns: 1fr 1fr; }
+}
+
+@media(max-width: 650px) {
+  .topbar { justify-content: center; text-align: center; }
+  .hero { min-height: 570px; }
+  .booking { padding: 22px; }
+  .booking-form { grid-template-columns: 1fr; }
+  .room-grid, .review-grid { grid-template-columns: 1fr; }
+  .facility-grid { grid-template-columns: 1fr 1fr; }
+  .gallery-grid { grid-template-columns: 1fr 1fr; }
+  .gallery-grid img { height: 150px; }
+  .intro-content h2, .dining-content h2 { font-size: 34px; }
+  .footer-grid { grid-template-columns: 1fr; }
+  .section { padding: 70px 0; }
+}
+</style>
+</head>
+
+<body>
+
+<!-- TOP BAR -->
+
+<div class="topbar">
+  <span>✉ reservations@royalgrandhotel.com</span>
+  <span>☎ +92 300 1234567</span>
+  <span>Luxury Hospitality • Karachi, Pakistan</span>
+</div>
+
+<!-- NAVBAR -->
+
+<header class="navbar">
+  <a href="#home" class="logo">
+    <div class="logo-icon">R</div>
+    <div>
+      <h2>ROYAL GRAND</h2>
+      <small>HOTEL & RESORT</small>
+    </div>
+  </a>
+
+  <nav class="nav-links" id="navLinks">
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#rooms">Rooms</a>
+    <a href="#facilities">Facilities</a>
+    <a href="#gallery">Gallery</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <a href="#booking" class="btn">BOOK A ROOM ↗</a>
+  <button class="menu-toggle" id="menuToggle" aria-label="Open menu">☰</button>
+</header>
+
+<main>
+
+<!-- HERO -->
+
+<section class="hero" id="home">
+  <div class="container">
+    <div class="hero-content reveal">
+      <div class="hero-tag">WELCOME TO ROYAL GRAND HOTEL</div>
+      <h1>Experience <span>Luxury.</span><br>Discover Comfort.</h1>
+      <p>
+        A world of refined hospitality, elegant accommodation,
+        exceptional dining, and unforgettable experiences awaits you.
+      </p>
+      <a href="#rooms" class="btn">EXPLORE OUR ROOMS ↗</a>
+    </div>
+  </div>
+</section>
+
+<!-- BOOKING BAR -->
+
+<section class="container" id="booking">
+  <div class="booking reveal">
+    <form class="booking-form" id="bookingForm">
+
+      <div class="booking-field">
+        <label>CHECK-IN</label>
+        <input type="date" name="checkin" id="checkin" required>
+      </div>
+
+      <div class="booking-field">
+        <label>CHECK-OUT</label>
+        <input type="date" name="checkout" id="checkout" required>
+      </div>
+
+      <div class="booking-field">
+        <label>GUESTS</label>
+        <select name="guests" required>
+          <option value="1">1 Guest</option>
+          <option value="2" selected>2 Guests</option>
+          <option value="3">3 Guests</option>
+          <option value="4">4 Guests</option>
+          <option value="5">5 Guests</option>
+        </select>
+      </div>
+
+      <div class="booking-field">
+        <label>ROOM TYPE</label>
+        <select name="room" required>
+          <option value="Deluxe Room">Deluxe Room</option>
+          <option value="Executive Suite">Executive Suite</option>
+          <option value="Presidential Suite">Presidential Suite</option>
+        </select>
+      </div>
+
+      <button type="submit" class="btn">CHECK AVAILABILITY</button>
+    </form>
+  </div>
+</section>
+
+<!-- ABOUT -->
+
+<section class="section" id="about">
+  <div class="container intro-grid">
+    <div class="intro-image reveal">
+      <img src="https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&fit=crop&w=1000&q=85" alt="Luxury hotel">
+      <div class="intro-badge">A WORLD OF LUXURY</div>
+    </div>
+
+    <div class="intro-content reveal">
+      <div class="eyebrow">ABOUT OUR HOTEL</div>
+      <h2>Redefining the Art of Hospitality</h2>
+      <p>
+        Royal Grand Hotel welcomes guests into a world where
+        sophisticated design, thoughtful service, and exceptional
+        comfort come together.
+      </p>
+      <p>
+        From beautifully designed rooms to memorable dining
+        experiences, every detail is created to make your stay
+        special and relaxing.
+      </p>
+
+      <ul class="intro-points">
+        <li>Elegant and spacious accommodation</li>
+        <li>Personalized guest services</li>
+        <li>Fine dining and culinary experiences</li>
+        <li>Premium wellness and leisure facilities</li>
+      </ul>
+
+      <a href="#facilities" class="btn">DISCOVER MORE →</a>
+    </div>
+  </div>
+</section>
+
+<!-- ROOMS -->
+
+<section class="section rooms" id="rooms">
+  <div class="container">
+    <div class="heading reveal">
+      <div class="eyebrow">ACCOMMODATION</div>
+      <h2>Rooms & Luxury Suites</h2>
+      <p>Relax in beautifully designed spaces with premium comfort and exceptional hospitality.</p>
+    </div>
+
+    <div class="room-grid">
+
+      <article class="room-card reveal">
+        <img src="https://images.unsplash.com/photo-1611892440504-42a792e24d32?auto=format&fit=crop&w=900&q=85" alt="Deluxe room">
+        <div class="room-info">
+          <h3>Deluxe Room</h3>
+          <p>A comfortable and elegant retreat with modern amenities and thoughtful details.</p>
+          <div class="room-meta">
+            <strong>PKR 18,000</strong>
+            <span>PER NIGHT</span>
+          </div>
+        </div>
+      </article>
+
+      <article class="room-card reveal">
+        <img src="https://images.unsplash.com/photo-1590490360182-c33d57733427?auto=format&fit=crop&w=900&q=85" alt="Executive suite">
+        <div class="room-info">
+          <h3>Executive Suite</h3>
+          <p>Spacious accommodation with refined interiors and a premium guest experience.</p>
+          <div class="room-meta">
+            <strong>PKR 28,000</strong>
+            <span>PER NIGHT</span>
+          </div>
+        </div>
+      </article>
+
+      <article class="room-card reveal">
+        <img src="https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?auto=format&fit=crop&w=900&q=85" alt="Presidential suite">
+        <div class="room-info">
+          <h3>Presidential Suite</h3>
+          <p>Experience exceptional space, exclusive elegance, and ultimate comfort.</p>
+          <div class="room-meta">
+            <strong>PKR 55,000</strong>
+            <span>PER NIGHT</span>
+          </div>
+        </div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<!-- FACILITIES -->
+
+<section class="section" id="facilities">
+  <div class="container">
+    <div class="heading reveal">
+      <div class="eyebrow">HOTEL EXPERIENCES</div>
+      <h2>Premium Facilities</h2>
+      <p>Enjoy a complete hospitality experience with our carefully selected services and facilities.</p>
+    </div>
+
+    <div class="facility-grid">
+
+      <article class="facility-card reveal">
+        <div class="facility-icon">🏊</div>
+        <h3>Swimming Pool</h3>
+        <p>Relax and refresh in our beautiful swimming pool.</p>
+      </article>
+
+      <article class="facility-card reveal">
+        <div class="facility-icon">🍽️</div>
+        <h3>Fine Dining</h3>
+        <p>Discover exceptional flavors and dining experiences.</p>
+      </article>
+
+      <article class="facility-card reveal">
+        <div class="facility-icon">💆</div>
+        <h3>Spa & Wellness</h3>
+        <p>Enjoy relaxation and rejuvenating wellness experiences.</p>
+      </article>
+
+      <article class="facility-card reveal">
+        <div class="facility-icon">🏋️</div>
+        <h3>Fitness Center</h3>
+        <p>Stay active with our modern fitness facilities.</p>
+      </article>
+
+      <article class="facility-card reveal">
+        <div class="facility-icon">📶</div>
+        <h3>Free Wi-Fi</h3>
+        <p>Stay connected throughout your hotel experience.</p>
+      </article>
+
+      <article class="facility-card reveal">
+        <div class="facility-icon">🚗</div>
+        <h3>Valet Parking</h3>
+        <p>Convenient parking assistance for our guests.</p>
+      </article>
+
+      <article class="facility-card reveal">
+        <div class="facility-icon">🛎️</div>
+        <h3>Room Service</h3>
+        <p>Enjoy convenient services in the comfort of your room.</p>
+      </article>
+
+      <article class="facility-card reveal">
+        <div class="facility-icon">💼</div>
+        <h3>Meeting Rooms</h3>
+        <p>Professional spaces for meetings and events.</p>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<!-- RESTAURANT -->
+
+<section class="section dining">
+  <div class="container dining-grid">
+    <img class="reveal" src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=1000&q=85" alt="Luxury restaurant dining">
+
+    <div class="dining-content reveal">
+      <div class="eyebrow">CULINARY EXCELLENCE</div>
+      <h2>An Exceptional Dining Experience</h2>
+      <p>
+        Discover a world of culinary creativity at Royal Grand Hotel.
+        Our dining experience brings together carefully selected
+        ingredients, elegant surroundings, and attentive service.
+      </p>
+      <p>
+        Whether you are enjoying breakfast, a business lunch,
+        or an unforgettable dinner, every visit is designed
+        to delight your senses.
+      </p>
+      <a href="#contact" class="btn">EXPLORE DINING →</a>
+    </div>
+  </div>
+</section>
+
+<!-- GALLERY -->
+
+<section class="section gallery" id="gallery">
+  <div class="container">
+    <div class="heading reveal">
+      <div class="eyebrow">VISUAL EXPERIENCE</div>
+      <h2>Discover Our Hotel</h2>
+      <p>Explore the beautiful spaces and memorable experiences of Royal Grand Hotel.</p>
+    </div>
+
+    <div class="gallery-grid reveal">
+      <img src="https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?auto=format&fit=crop&w=700&q=85" alt="Hotel exterior">
+      <img src="https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&fit=crop&w=700&q=85" alt="Hotel pool">
+      <img src="https://images.unsplash.com/photo-1611892440504-42a792e24d32?auto=format&fit=crop&w=700&q=85" alt="Luxury bedroom">
+      <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=700&q=85" alt="Restaurant">
+      <img src="https://images.unsplash.com/photo-1571896349842-33c89424de2d?auto=format&fit=crop&w=700&q=85" alt="Resort">
+      <img src="https://images.unsplash.com/photo-1582719508461-905c673771fd?auto=format&fit=crop&w=700&q=85" alt="Hotel suite">
+    </div>
+  </div>
+</section>
+
+<!-- REVIEWS -->
+
+<section class="section" id="reviews">
+  <div class="container">
+    <div class="heading reveal">
+      <div class="eyebrow">GUEST EXPERIENCES</div>
+      <h2>What Our Guests Say</h2>
+      <p>Discover the kind of hospitality experience we aim to provide.</p>
+    </div>
+
+    <div class="review-grid">
+
+      <article class="review-card reveal">
+        <div class="stars">★★★★★</div>
+        <p>"Beautiful rooms, elegant interiors, and a welcoming atmosphere. A wonderful concept for a relaxing stay."</p>
+        <h3>Ahmed Khan</h3>
+        <small>HOTEL GUEST</small>
+      </article>
+
+      <article class="review-card reveal">
+        <div class="stars">★★★★★</div>
+        <p>"The dining experience was excellent, and the attention to detail made the visit memorable."</p>
+        <h3>Sarah Williams</h3>
+        <small>HOTEL GUEST</small>
+      </article>
+
+      <article class="review-card reveal">
+        <div class="stars">★★★★★</div>
+        <p>"A stylish and comfortable hotel experience. The atmosphere and facilities were impressive."</p>
+        <h3>Daniel Smith</h3>
+        <small>HOTEL GUEST</small>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+
+<section class="section cta">
+  <div class="container reveal">
+    <div class="eyebrow">YOUR LUXURY ESCAPE</div>
+    <h2>Make Your Stay Extraordinary</h2>
+    <p>Experience thoughtful hospitality, beautiful surroundings, and memorable moments at Royal Grand Hotel.</p>
+    <a href="#booking" class="btn">RESERVE YOUR STAY ↗</a>
+  </div>
+</section>
+
+<!-- CONTACT -->
+
+<section class="section" id="contact">
+  <div class="container contact-grid">
+
+    <div class="contact-info reveal">
+      <div class="eyebrow">CONTACT & RESERVATIONS</div>
+      <h2>We Would Love to Hear From You</h2>
+      <p>Get in touch with our hospitality team for room inquiries, hotel information, and special requests.</p>
+
+      <div class="contact-item"><strong>Address:</strong> Your Hotel Address, Karachi, Pakistan</div>
+      <div class="contact-item"><strong>Reservations:</strong> +92 300 1234567</div>
+      <div class="contact-item"><strong>Email:</strong> reservations@royalgrandhotel.com</div>
+      <div class="contact-item"><strong>Reception:</strong> Available 24 Hours</div>
+    </div>
+
+    <form class="contact-form reveal" id="contactForm">
+      <h3>Send an Inquiry</h3>
+
+      <div class="form-group">
+        <input type="text" name="name" placeholder="Your Name" required>
+      </div>
+
+      <div class="form-group">
+        <input type="email" name="email" placeholder="Email Address" required>
+      </div>
+
+      <div class="form-group">
+        <input type="tel" name="phone" placeholder="Phone Number" required>
+      </div>
+
+      <div class="form-group">
+        <textarea name="message" placeholder="Your Message" required></textarea>
+      </div>
+
+      <button class="btn" type="submit">SEND MESSAGE →</button>
+    </form>
+
+  </div>
+</section>
+
+</main>
+
+<!-- FOOTER -->
+
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+
+      <div>
+        <h3>ROYAL GRAND HOTEL</h3>
+        <p>Discover refined hospitality, elegant accommodation, exceptional dining, and unforgettable experiences.</p>
+      </div>
+
+      <div>
+        <h3>Explore</h3>
+        <a href="#home">Home</a>
+        <a href="#about">About Hotel</a>
+        <a href="#rooms">Rooms & Suites</a>
+        <a href="#facilities">Facilities</a>
+      </div>
+
+      <div>
+        <h3>Experiences</h3>
+        <a href="#gallery">Gallery</a>
+        <a href="#reviews">Guest Reviews</a>
+        <a href="#booking">Reservations</a>
+        <a href="#contact">Contact</a>
+      </div>
+
+      <div>
+        <h3>Contact</h3>
+        <p>Karachi, Pakistan</p>
+        <p>+92 300 1234567</p>
+        <p>reservations@royalgrandhotel.com</p>
+      </div>
+
+    </div>
+
+    <div class="footer-bottom">
+      © <span id="year"></span> Royal Grand Hotel. All Rights Reserved.
+    </div>
+  </div>
+</footer>
+
+<button class="back-top" id="backTop" aria-label="Back to top">↑</button>
+
+<script>
+// MOBILE NAVIGATION
+
+const menuToggle = document.getElementById("menuToggle");
+const navLinks = document.getElementById("navLinks");
+
+menuToggle.addEventListener("click", () => {
+  navLinks.classList.toggle("active");
+  menuToggle.textContent =
+    navLinks.classList.contains("active") ? "✕" : "☰";
+});
+
+document.querySelectorAll(".nav-links a").forEach(link => {
+  link.addEventListener("click", () => {
+    navLinks.classList.remove("active");
+    menuToggle.textContent = "☰";
+  });
+});
+
+// SET MINIMUM BOOKING DATE
+
+const checkin = document.getElementById("checkin");
+const checkout = document.getElementById("checkout");
+
+const today = new Date();
+const localDate = new Date(
+  today.getTime() - today.getTimezoneOffset() * 60000
+).toISOString().split("T")[0];
+
+checkin.min = localDate;
+checkout.min = localDate;
+
+checkin.addEventListener("change", () => {
+  checkout.min = checkin.value;
+
+  if (checkout.value && checkout.value <= checkin.value) {
+    checkout.value = "";
+  }
+});
+
+// BOOKING FORM DEMO
+
+document.getElementById("bookingForm").addEventListener("submit", function(event) {
+  event.preventDefault();
+
+  const formData = new FormData(this);
+  const arrival = formData.get("checkin");
+  const departure = formData.get("checkout");
+
+  if (departure <= arrival) {
+    alert("Check-out date must be after check-in date.");
+    return;
+  }
+
+  alert(
+    "Booking inquiry received in this demo!\n" +
+    "Room: " + formData.get("room") +
+    "\nGuests: " + formData.get("guests") +
+    "\nCheck-in: " + arrival +
+    "\nCheck-out: " + departure
+  );
+
+  this.reset();
+  checkout.min = checkin.min;
+});
+
+// CONTACT FORM DEMO
+
+document.getElementById("contactForm").addEventListener("submit", function(event) {
+  event.preventDefault();
+
+  alert("Thank you! Your inquiry has been submitted in this demo.");
+
+  this.reset();
+});
+
+// SCROLL REVEAL
+
+const observer = new IntersectionObserver((entries) => {
+  entries.forEach(entry => {
+    if (entry.isIntersecting) {
+      entry.target.classList.add("show");
+      observer.unobserve(entry.target);
+    }
+  });
+}, { threshold: 0.12 });
+
+document.querySelectorAll(".reveal").forEach(element => {
+  observer.observe(element);
+});
+
+// BACK TO TOP
+
+const backTop = document.getElementById("backTop");
+
+window.addEventListener("scroll", () => {
+  backTop.style.display = window.scrollY > 400 ? "block" : "none";
+});
+
+backTop.addEventListener("click", () => {
+  window.scrollTo({ top: 0, behavior: "smooth" });
+});
+
+// CURRENT YEAR
+
+document.getElementById("year").textContent = new Date().getFullYear();
+
+</script>
+
+</body>
+</html>
